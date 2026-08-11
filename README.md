@@ -2,9 +2,9 @@
 <h3 align="center">B.S. Computer Science & Data Analytics (CSDA) Student at IIT Patna | Full-Stack Developer</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aarshini09&style=flat-square&color=emerald" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/stars/Aarshini09?style=flat-square&color=teal" alt="GitHub Stars"/>
-  <img src="https://img.shields.io/github/forks/Aarshini09?style=flat-square&color=blue" alt="GitHub Forks"/>
+  <img src="https://img.shields.io/badge/Profile_Views-Active-10b981?style=flat-square" alt="Profile Views"/>
+  <img src="https://img.shields.io/badge/GitHub-Aarshini09-10b981?style=flat-square&logo=github" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/IIT_Patna-CSDA-3b82f6?style=flat-square" alt="IIT Patna"/>
 </p>
 
 ---
@@ -24,7 +24,7 @@
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=cafe&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
@@ -43,5 +43,5 @@
   <a href="mailto:antrapriyadarshini9@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/antra-priyadarshini-79a5a0399" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://www.instagram.com/antra_p0905" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: antra_0905"/>
+  <img src="https://img.shields.io/badge/Discord-antra__0905-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
 </p>
